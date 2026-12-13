@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="190" viewBox="0 0 460 190" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub в цифрах</title>
+  <desc id="desc">Сводная статистика по публичным репозиториям пользователя и его организаций</desc>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .title { font-size: 16px; font-weight: 600; fill: #58a6ff; }
+    .hint { font-size: 10px; fill: #8b949e; }
+    .num { font-size: 26px; font-weight: 700; fill: #e6edf3; }
+    .num-small { font-size: 19px; font-weight: 700; fill: #e6edf3; }
+    .label { font-size: 11px; fill: #8b949e; }
+    .lang { font-size: 11px; font-weight: 500; fill: #c9d1d9; }
+    .value { font-size: 11px; font-weight: 600; fill: #8b949e; }
+  </style>
+  <rect x="0.5" y="0.5" width="459" height="189" rx="10" fill="#0f2027" stroke="#2c5364"/>
+  <text class="title" x="24" y="33">GitHub в цифрах</text>
+  <text class="hint" x="436" y="33" text-anchor="end">профиль + организации</text>
+  <line x1="24" y1="46" x2="436" y2="46" stroke="#1f3b4d" stroke-width="1"/>
+  <line x1="230" y1="62" x2="230" y2="170" stroke="#1f3b4d" stroke-width="1"/>
+  <text class="num" x="126" y="96" text-anchor="middle">75</text>
+  <text class="label" x="126" y="112" text-anchor="middle">репозиториев</text>
+  <text class="num" x="334" y="96" text-anchor="middle">7</text>
+  <text class="label" x="334" y="112" text-anchor="middle">организаций</text>
+  <text class="num" x="126" y="152" text-anchor="middle">9</text>
+  <text class="label" x="126" y="168" text-anchor="middle">языков</text>
+  <text class="num-small" x="334" y="152" text-anchor="middle">2021–2026</text>
+  <text class="label" x="334" y="168" text-anchor="middle">период активности</text>
+</svg>
