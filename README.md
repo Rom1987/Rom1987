@@ -42,7 +42,7 @@
 <br/>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,kafka,rabbitmq,elasticsearch,nginx&perline=10" alt="Базы данных и инфраструктура" />
 <br/>
-<img src="https://skillicons.dev/icons?i=django,fastapi,react,ts,bootstrap,jquery,wordpress&perline=10" alt="Фреймворки" />
+<img src="https://skillicons.dev/icons?i=django,fastapi,bootstrap,jquery,wordpress&perline=10" alt="Фреймворки" />
 <br/>
 <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,figma,pycharm,idea,vscode,ubuntu,arch,virtualbox&perline=12" alt="Инструменты" />
 
